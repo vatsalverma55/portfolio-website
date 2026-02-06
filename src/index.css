@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+section {
+  padding: 80px 10%;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+p {
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: #0f172a;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 10%;
+  border-bottom: 1px solid #1e293b;
+  z-index: 1000;
+}
+
+.navbar h2 {
+  color: #38bdf8;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+}
+
+.navbar li {
+  margin-left: 25px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #f1f5f9;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #38bdf8;
+}
+
+/* Home Section */
+.home {
+  text-align: center;
+  padding-top: 120px;
+}
+
+.home h1 {
+  font-size: 3rem;
+}
+
+.home span {
+  color: #38bdf8;
+}
+
+.home button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  border: none;
+  background: #38bdf8;
+  color: black;
+  font-weight: 600;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home button:hover {
+  background: #0ea5e9;
+  transform: scale(1.05);
+}
+
+/* Cards */
+.card {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(56, 189, 248, 0.2);
+}
+
+/* Skills */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* Projects */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+/* Contact */
+.contact p {
+  text-align: center;
+  margin: 10px 0;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+  .navbar ul {
+    display: none;
+  }
+
+  .home h1 {
+    font-size: 2.2rem;
+  }
+}
